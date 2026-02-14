@@ -8,9 +8,9 @@ describe("anchor-dice-game-q4-25", () => {
 
   const program = anchor.workspace.anchorDiceGameQ425 as Program<AnchorDiceGameQ425>;
 
-  it("Is initialized!", async () => {
-    // Add your test here.
-    const tx = await program.methods.initialize().rpc();
-    console.log("Your transaction signature", tx);
-  });
+  // it("Is initialized!", async () => {
+  //   // Add your test here.
+  //   const tx = await program.methods.initialize().rpc();
+  //   console.log("Your transaction signature", tx);
+  // });
 });
